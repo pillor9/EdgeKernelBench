@@ -1,0 +1,374 @@
+[
+  {
+    "paper_id": "002",
+    "task_id": "ekb_l1_028_conv",
+    "vivo_cpu": {
+      "kib": 6144,
+      "profile_sha256": "84e904bf0874a4d34359e4693c935c03defb7ad8c00a199ad2cd2e57449bb736"
+    },
+    "rk3588_gpu": {
+      "kib": 49152,
+      "profile_sha256": "8bbf83f7cde5c7a4361cf0645af2dc5fcbed2e71dcd76ec57ba282286d0c1836"
+    },
+    "jetson_gpu": {
+      "kib": 49152,
+      "profile_sha256": "587cc7482b7251917c124c284b01bf720a4036a9f7eab3108637a5bb42408a8d"
+    }
+  },
+  {
+    "paper_id": "008",
+    "task_id": "ekb_l1_033_convolutiondepthwise",
+    "vivo_cpu": {
+      "kib": 2048,
+      "profile_sha256": "f96edcb1a396403969215c9a6b117bfccb4d188652e67e6a24180c6e5721cc23"
+    },
+    "rk3588_gpu": {
+      "kib": 16384,
+      "profile_sha256": "0ec766e4376ce939449c49e9f6629854fe2b6ad2a877d9fa72d345ce61986ac3"
+    },
+    "jetson_gpu": {
+      "kib": 98304,
+      "profile_sha256": "50f31af70fa9c2533f8b78d8e08b86b786e512cb17391435be20431054f140c2"
+    }
+  },
+  {
+    "paper_id": "019",
+    "task_id": "ekb_l1_074_group_convolution_2d_kernel",
+    "vivo_cpu": {
+      "kib": 12288,
+      "profile_sha256": "b39f212268d960281e65d834b0b13eab03018aaa0a28edd5e8c9de5556601e50"
+    },
+    "rk3588_gpu": {
+      "kib": 98304,
+      "profile_sha256": "f49ba80655060ec605cfaef92be82347b57632a3902086eca6005ba826869f76"
+    },
+    "jetson_gpu": {
+      "kib": 196608,
+      "profile_sha256": "cccf3310843566a6349928ef8dd61db1a28b0b68c3ae32f055e1c2b78672d0e9"
+    }
+  },
+  {
+    "paper_id": "020",
+    "task_id": "ekb_l1_050_einsum",
+    "vivo_cpu": {
+      "kib": 6144,
+      "profile_sha256": "54be45f84ca900dd0bb479ca1a0af34a39ab4ee53b5c2570529cff199dd55abf"
+    },
+    "rk3588_gpu": {
+      "kib": 6144,
+      "profile_sha256": "f3ced42b91f230c6225c0e8dae9e604262da05687f9b892a2c1b0d0ba0e61397"
+    },
+    "jetson_gpu": {
+      "kib": 6144,
+      "profile_sha256": "462d0699a62e9cc9b225bededc9a65fa2752218c7c676ede00b4135fb590e5cb"
+    }
+  },
+  {
+    "paper_id": "025",
+    "task_id": "ekb_l1_061_gemm",
+    "vivo_cpu": {
+      "kib": 3072,
+      "profile_sha256": "43ce96b200ac18dea8c2c6ce7036c137098758eae9dfa190cad675899d1080ba"
+    },
+    "rk3588_gpu": {
+      "kib": 3072,
+      "profile_sha256": "cad603596f3c360ab60273b4f44a5a05d307f4a1886bd282736305c784589c09"
+    },
+    "jetson_gpu": {
+      "kib": 3072,
+      "profile_sha256": "f7a1cf4011f57ecadda5084566a9e0e174f2d424b1f9b9183150e9b7852eee3e"
+    }
+  },
+  {
+    "paper_id": "030",
+    "task_id": "ekb_l1_066_gemm_transposed",
+    "vivo_cpu": {
+      "kib": 1536,
+      "profile_sha256": "65e4ce3d638edb8088fbe2c2637dc87ad724e8bc7e2fcd5ca2190846ff36a0ee"
+    },
+    "rk3588_gpu": {
+      "kib": 1536,
+      "profile_sha256": "1181063399c398b8e82acd1da15ad31e5fe8125c2c6ba73f1b927bd63856a06e"
+    },
+    "jetson_gpu": {
+      "kib": 1536,
+      "profile_sha256": "5bddb151594b51eea34e033d081ad918abd1f95b20ca6fb6d9c17536ecafbe72"
+    }
+  },
+  {
+    "paper_id": "037",
+    "task_id": "ekb_l1_081_layernorm",
+    "vivo_cpu": {
+      "kib": 6144,
+      "profile_sha256": "47778caeb6c35678dedc8820ca2b75c09d7a0897730cfd04cf30d6cd1e1d9bc1"
+    },
+    "rk3588_gpu": {
+      "kib": 49152,
+      "profile_sha256": "d5637893505750e67beeac0c761c215df1f84b5b5dc46e8624c81e587bac32f2"
+    },
+    "jetson_gpu": {
+      "kib": 98304,
+      "profile_sha256": "b570c5033479f17668a3ab0957e8923e5d458553d8bc3219b95669cefa2c7bc8"
+    }
+  },
+  {
+    "paper_id": "041",
+    "task_id": "ekb_l1_085_logsoftmax",
+    "vivo_cpu": {
+      "kib": 48,
+      "profile_sha256": "30bdba36401acbb7d7146cc6cdc95d0d1fcfd6701c04d6137989ae56e0a77807"
+    },
+    "rk3588_gpu": {
+      "kib": 48,
+      "profile_sha256": "c3cc4fd1a1921fc3ab969f38049a9089364943e43d2f63507cbf0ca158b94295"
+    },
+    "jetson_gpu": {
+      "kib": 48,
+      "profile_sha256": "26eb89e540e4830f94333214824f1a69e14383215825980c56b7f75ca1d3881a"
+    }
+  },
+  {
+    "paper_id": "047",
+    "task_id": "ekb_l1_119_softmax",
+    "vivo_cpu": {
+      "kib": 48,
+      "profile_sha256": "30bdba36401acbb7d7146cc6cdc95d0d1fcfd6701c04d6137989ae56e0a77807"
+    },
+    "rk3588_gpu": {
+      "kib": 48,
+      "profile_sha256": "c3cc4fd1a1921fc3ab969f38049a9089364943e43d2f63507cbf0ca158b94295"
+    },
+    "jetson_gpu": {
+      "kib": 48,
+      "profile_sha256": "26eb89e540e4830f94333214824f1a69e14383215825980c56b7f75ca1d3881a"
+    }
+  },
+  {
+    "paper_id": "054",
+    "task_id": "ekb_l1_069_globalaveragepool_2d",
+    "vivo_cpu": {
+      "kib": 24,
+      "profile_sha256": "8ea6041dfff615506234be3fdc4a3b250458ec9059d91352f900fad0775eecca"
+    },
+    "rk3588_gpu": {
+      "kib": 48,
+      "profile_sha256": "78942e014d7d958c0a2a2457c45261f76c4dec3c117cad16393438cd6c4ceace"
+    },
+    "jetson_gpu": {
+      "kib": 48,
+      "profile_sha256": "1b6b4466b4cfe98e8824be6d894c6bcc45883385c64c6a7fb079aae30daf23d0"
+    }
+  },
+  {
+    "paper_id": "121",
+    "task_id": "ekb_l2_009_bmm_instancenorm_add_mul",
+    "vivo_cpu": {
+      "kib": 6144,
+      "profile_sha256": "5fc164c550586166b66344d860fcfa80a63f24f73fdf8989ab05c23366c2bd9f"
+    },
+    "rk3588_gpu": {
+      "kib": 6144,
+      "profile_sha256": "d905fabfe5d4e84e8088050fd67e55cf729080ac98ffdbc74353f19c16ae68aa"
+    },
+    "jetson_gpu": {
+      "kib": 6144,
+      "profile_sha256": "9b2c9dd290436af9e8ccf0de2ed0acb12cd25e0522599b3f9170bcc381b7fec6"
+    }
+  },
+  {
+    "paper_id": "124",
+    "task_id": "ekb_l2_023_conv2d_add_scale_sigmoid_groupnorm",
+    "vivo_cpu": {
+      "kib": 12288,
+      "profile_sha256": "9f43f7849d8bcefc5938aa002086ad3c9890fd404f4a186020d99cc20454cbbc"
+    },
+    "rk3588_gpu": {
+      "kib": 98304,
+      "profile_sha256": "4c300025d4bec804aa594d24ef73295de44f3693bb845729b59985eea8c2a2ba"
+    },
+    "jetson_gpu": {
+      "kib": 196608,
+      "profile_sha256": "3df34f5a8bbd4c9285ad6ed594fb3802ce7246493d5bc391c649c2dc944704d2"
+    }
+  },
+  {
+    "paper_id": "137",
+    "task_id": "ekb_l2_028_conv2d_gelu_globalavgpool",
+    "vivo_cpu": {
+      "kib": 4096,
+      "profile_sha256": "e562115e97daf34603bb9adeb8df2372add365e3187a1bdf850a431371956aad"
+    },
+    "rk3588_gpu": {
+      "kib": 16384,
+      "profile_sha256": "5a53d83fc6fea41925c8d2b809a524e1f893ab98eab8be6d5f964787cf4eb73c"
+    },
+    "jetson_gpu": {
+      "kib": 49152,
+      "profile_sha256": "f8f8b71d5a77995042c78ef795c06db1e83bdbd8e866bbe31bb02bcbda180e83"
+    }
+  },
+  {
+    "paper_id": "151",
+    "task_id": "ekb_l2_051_conv_bn_relu_unit",
+    "vivo_cpu": {
+      "kib": 12288,
+      "profile_sha256": "16bd1d910050f343960c11256f423989ec55849731a089e32dc3bf1882bc1355"
+    },
+    "rk3588_gpu": {
+      "kib": 32768,
+      "profile_sha256": "e370a6df7803e8554a9192f20aedc6201f018bf11abc50b5954f55096d49be19"
+    },
+    "jetson_gpu": {
+      "kib": 196608,
+      "profile_sha256": "c9e2cad081528971d4708cc95eea8c09e8d83dfa07c5f2d122a0b869d51fe1a3"
+    }
+  },
+  {
+    "paper_id": "153",
+    "task_id": "ekb_l2_011_bottleneck_residual",
+    "vivo_cpu": {
+      "kib": 2048,
+      "profile_sha256": "d10a5a58c11ecc4f73e2871a3c576495befcc73ec26b068a3e1c1bd4240d54a1"
+    },
+    "rk3588_gpu": {
+      "kib": 98304,
+      "profile_sha256": "d1d1fe89a630d9ce565c67e2ccfc6f7f68c21ea727bfb1ef53c4f9544766afeb"
+    },
+    "jetson_gpu": {
+      "kib": 16384,
+      "profile_sha256": "22d0645afbc2210fd8a48e2cb11b316a760b2c4efe673a57a8e9044c5246e59e"
+    }
+  },
+  {
+    "paper_id": "155",
+    "task_id": "ekb_l2_105_linear_gelu_linear_mlp",
+    "vivo_cpu": {
+      "kib": 6144,
+      "profile_sha256": "ff8e58a2f285e85f0033a4a6d4ff4d7f73c6e80e908c30d12d4f5d72477d0079"
+    },
+    "rk3588_gpu": {
+      "kib": 12288,
+      "profile_sha256": "c39b00a157642d3dbdc3cba06896a85a9b549a4e44a42b84f03cbcd7b829362d"
+    },
+    "jetson_gpu": {
+      "kib": 24576,
+      "profile_sha256": "c7ffacc9ecc236248ede409254d4d4fcee97d59306bb69a4bdae2d5997e757e5"
+    }
+  },
+  {
+    "paper_id": "156",
+    "task_id": "ekb_l2_004_attention_decomposed",
+    "vivo_cpu": {
+      "kib": 6144,
+      "profile_sha256": "ebda2f4c696d652c5f5e3f6021a6116d213d318956f511d7fc68a3a67ff9273b"
+    },
+    "rk3588_gpu": {
+      "kib": 12288,
+      "profile_sha256": "11d8d87883885521fd075d58d130cbb67dfc1aff4aec2a0870a09ca70f5ae168"
+    },
+    "jetson_gpu": {
+      "kib": 24576,
+      "profile_sha256": "678b3d2d3c07b2d626126e4e9760d02f7f1bb989644191a92f5b2504e3929011"
+    }
+  },
+  {
+    "paper_id": "159",
+    "task_id": "ekb_l2_068_depthwise_pointwise_bn_act",
+    "vivo_cpu": {
+      "kib": 24576,
+      "profile_sha256": "6e2bbcb1a32a5dd3dbe88593dc7259bbe3eb36913d8a876fc57d407d5008eae3"
+    },
+    "rk3588_gpu": {
+      "kib": 32768,
+      "profile_sha256": "8993f2ce780f489d9fa10a851e39c5d9d4e9dc56287cd9365638b83dfc15a210"
+    }
+  },
+  {
+    "paper_id": "321",
+    "task_id": "ekb_l2_088_geglu_ffn",
+    "jetson_gpu": {
+      "kib": 24576,
+      "profile_sha256": "7ce7b621c8b5f37e1ac89c670425e0556a62d20102aa654edd36d290837fb66f"
+    }
+  },
+  {
+    "paper_id": "332",
+    "task_id": "ekb_l2_008_bifpn_fusion",
+    "vivo_cpu": {
+      "kib": 6144,
+      "profile_sha256": "bf21d9d33f05608d8c3b95449f0819663bdc33eb44b82da6beea035800d041e4"
+    },
+    "rk3588_gpu": {
+      "kib": 6144,
+      "profile_sha256": "7e66cdf79cbe1b90a7452082051ca115e026d5fd89cdb617237c21c12c83990b"
+    },
+    "jetson_gpu": {
+      "kib": 12288,
+      "profile_sha256": "d6ebf429319c04c076acd47e2f0f7de633352c6d34b663ac40518539e94f0aa2"
+    }
+  },
+  {
+    "paper_id": "427",
+    "task_id": "ekb_l3_007_efficientnet_lite0",
+    "vivo_cpu": {
+      "kib": 24576,
+      "profile_sha256": "134cdde0b0cfc21cf8ee55abccd86bdff32a9d5664e6c6a34ad0ff604dfaa962"
+    },
+    "rk3588_gpu": {
+      "kib": 98304,
+      "profile_sha256": "069171bec390d836b499ce95e4f8483152974d6ded9148f828d2b43341cdfd31"
+    },
+    "jetson_gpu": {
+      "kib": 4096,
+      "profile_sha256": "dee32f45edf490c7ffb5b32a642c9fe6c4f838c8c323ef0497d5f961e2d96807"
+    }
+  },
+  {
+    "paper_id": "428",
+    "task_id": "ekb_l3_034_squeezenet11",
+    "vivo_cpu": {
+      "kib": 24576,
+      "profile_sha256": "5976c7eda6179362ee698d905cf007b97e7a7efedede43abc44dedc995799e1b"
+    },
+    "rk3588_gpu": {
+      "kib": 49152,
+      "profile_sha256": "d05aa0213476ca575711509837c75f0fd4f01e2f84b7f891e5c59c7c709de239"
+    },
+    "jetson_gpu": {
+      "kib": 49152,
+      "profile_sha256": "5b6d47526f52f5a4aed4809e85f2e63e44e45358a1efebef80ff1bb0ccd67265"
+    }
+  },
+  {
+    "paper_id": "431",
+    "task_id": "ekb_l3_039_transformer_encoder4",
+    "vivo_cpu": {
+      "kib": 12288,
+      "profile_sha256": "63f8c63b3da68cca4f9b9fcfb3c68c7ae03d4553af74bf89e5f66aaf0780d9e8"
+    },
+    "rk3588_gpu": {
+      "kib": 24576,
+      "profile_sha256": "e4658f5d41bace2df4ca6cc5a3dbf929126b4b82c859c0f1c67b648f90eff0f2"
+    },
+    "jetson_gpu": {
+      "kib": 24576,
+      "profile_sha256": "eab7c6428935ee426a6937371d6ce9d797b25cec08110638f2de010e83acd750"
+    }
+  },
+  {
+    "paper_id": "432",
+    "task_id": "ekb_l3_040_unet_small",
+    "vivo_cpu": {
+      "kib": 49152,
+      "profile_sha256": "3bf96a761635f837c661c2ca6d4c23956bd3770c0d50f08af3468c31d34de1c2"
+    },
+    "rk3588_gpu": {
+      "kib": 98304,
+      "profile_sha256": "ced3a0bf5a19bbf14875e271846f6d7cfa9034f8e6887227812cc26f0bf858d3"
+    },
+    "jetson_gpu": {
+      "kib": 98304,
+      "profile_sha256": "9c1f3e5fd6f10c0de638dd2f3956206a4f4d9f20436b44909274aacce746caa4"
+    }
+  }
+]

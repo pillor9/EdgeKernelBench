@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="26" viewBox="0 0 84 26" role="img" aria-labelledby="title">
+  <title id="title">BibTeX citation</title>
+  <path fill="#44464b" d="M0 0h30v26H0z"/>
+  <path fill="#efc36d" d="M30 0h54v26H30z"/>
+  <g transform="translate(-2 -1)">
+    <path fill="#fff" d="M10 9h6v5c0 3-1.8 5-5.2 6l-.8-2c2-.7 3-1.8 3-3.2h-3zM18 9h6v5c0 3-1.8 5-5.2 6l-.8-2c2-.7 3-1.8 3-3.2h-3z"/>
+  </g>
+  <text x="57" y="17.5" fill="#123b33" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" textLength="44" lengthAdjust="spacingAndGlyphs">BibTeX</text>
+</svg>

@@ -1,0 +1,6 @@
+EdgeKernelBench — LEKA
+Copyright 2026 the EdgeKernelBench contributors.
+
+The prompts, skills and workflow in this directory are licensed under the
+Apache License, Version 2.0. Benchmark task templates and the TVM patch
+retain their own terms in the parent repository.

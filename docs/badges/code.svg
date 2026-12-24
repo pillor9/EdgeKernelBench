@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="26" viewBox="0 0 74 26" role="img" aria-labelledby="title">
+  <title id="title">Code</title>
+  <path fill="#44464b" d="M0 0h30v26H0z"/>
+  <path fill="#1265b1" d="M30 0h44v26H30z"/>
+  <g transform="translate(-2 -1)">
+    <path d="m12.5 9.5-4.5 4.5 4.5 4.5M21.5 9.5 26 14l-4.5 4.5M19 7l-4 14"
+          fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text x="52" y="17.5" fill="#fff" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" textLength="32" lengthAdjust="spacingAndGlyphs">Code</text>
+</svg>
